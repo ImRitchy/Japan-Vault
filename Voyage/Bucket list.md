@@ -1,0 +1,11 @@
+- traîner avec des japonais - bars style asosibar ?
+- concert
+- baigner à la mer
+- rassemblement jdm
+- endroits d'animes irl
+- montre 
+- drink combination coolish kombini
+- combat sumo
+- café chat
+- onsen
+- temple de nuit
