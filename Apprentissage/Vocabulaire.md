@@ -69,6 +69,9 @@
 
 
 ### Verbes
+###### auxiliaires
+- desu = être
+
 ###### Verbes 'normaux' ?
 - nomimasu = boire
 - tabemasu = manger
