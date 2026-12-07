@@ -1,0 +1,4 @@
+- On utilise la forme du dictionnaire pour le présent et le futur
+	- futur déterminé en fonction du contexte -> ashita kiku = je demanderai demain
+- Le verbe se place à la fin de la phrase
+- on utilise pas les pronoms personnels

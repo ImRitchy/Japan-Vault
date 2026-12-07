@@ -69,13 +69,40 @@
 
 
 ### Verbes
-###### auxiliaires
-- desu = être
-
+###### auxiliaires 
+- desu = être -> purement déclaratif (kombini desu = c un kombini)
+- aru / iru = être / avoir -> indique une présence (kombini desu = il y a un kombini)
+	- aru -> pour les objets
+	- iru -> les êtres vivants
 ###### Verbes 'normaux' ?
-- nomimasu = boire
-- tabemasu = manger
-- Shimasu = faire
+- nomu = boire
+- taberu = manger
+- suru = faire
+- iku = aller
+- kuru = venir
+- kaeru = revenir
+- dekiru = être capable
+- wakaru = comprendre
+- miru = regarder/voir
+- yomu = lire
+- hanasu = parler
+- kau = acheter
+- omou = penser
+- kiku = demander
+- iu = dire
+- oshieru = enseigner 
+- naru = devenir
+- sumu = vivre
+- matsu = attendre
+- motsu = posséder
+- ageru = donner
+- morau = recevoir
+- noru = monter dans un véhicule
+- yameru = arrêter/abandonner
+- shinu = mourir
+- asobu = jouer/se divertir
+- nugu = se déshabiller
+-  
 ###### Verbes 'composés' ?
 - Benkyou shimasu = étudier (études + faire)
 
