@@ -1,4 +1,6 @@
-- On utilise la forme du dictionnaire pour le présent et le futur
+- On utilise la forme du dictionnaire pour le présent et le futur & surtout les actions récurrentes
 	- futur déterminé en fonction du contexte -> ashita kiku = je demanderai demain
+- Forme polie = forme en -masu:
+	- 
 - Le verbe se place à la fin de la phrase
 - on utilise pas les pronoms personnels

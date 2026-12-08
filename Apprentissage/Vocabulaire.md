@@ -71,7 +71,7 @@
 ### Verbes
 ###### auxiliaires 
 - desu = être -> purement déclaratif (kombini desu = c un kombini)
-- aru / iru = être / avoir -> indique une présence (kombini desu = il y a un kombini)
+- aru / iru = être / avoir -> indique une présence (kombini aru = il y a un kombini)
 	- aru -> pour les objets
 	- iru -> les êtres vivants
 ###### Verbes 'normaux' ?
