@@ -73,32 +73,32 @@
 - desu = être -> purement déclaratif (kombini desu = c un kombini)
 - aru / iru = être / avoir -> indique une présence (kombini aru = il y a un kombini)
 	- aru -> pour les objets
-	- iru -> les êtres vivants
+	- iru -> les êtres vivants -> 2eme
 ###### Verbes 'normaux' ?
-- nomu = boire
-- taberu = manger
+- nomu = boire -> 
+- taberu = manger -> 2eme
 - suru = faire
 - iku = aller
 - kuru = venir
 - kaeru = revenir
-- dekiru = être capable
+- dekiru = être capable -> 2eme
 - wakaru = comprendre
-- miru = regarder/voir
+- miru = regarder/voir -> 2eme
 - yomu = lire
 - hanasu = parler
 - kau = acheter
 - omou = penser
 - kiku = demander
 - iu = dire
-- oshieru = enseigner 
+- oshieru = enseigner -> 2eme
 - naru = devenir
 - sumu = vivre
 - matsu = attendre
 - motsu = posséder
-- ageru = donner
+- ageru = donner -> 2eme
 - morau = recevoir
 - noru = monter dans un véhicule
-- yameru = arrêter/abandonner
+- yameru = arrêter/abandonner -> 2eme
 - shinu = mourir
 - asobu = jouer/se divertir
 - nugu = se déshabiller

@@ -4,3 +4,9 @@
 	- 
 - Le verbe se place à la fin de la phrase
 - on utilise pas les pronoms personnels
+
+#### Groupes
+![[Screenshot 2026-12-14 at 21.30.06.png]]
+
+- masu = forme polie
+- 
