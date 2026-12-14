@@ -8,5 +8,9 @@
 #### Groupes
 ![[Screenshot 2026-12-14 at 21.30.06.png]]
 
-- masu = forme polie
-- 
+- -masu = forme polie
+- -mashou
+- -tai
+- -nai = négation | -masen = négation polie
+	- exception : aru -> nai
+	- exception : iu -> iwanai (et les autres en `u` -> `wa`)

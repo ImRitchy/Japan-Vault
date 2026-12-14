@@ -80,7 +80,7 @@
 - suru = faire
 - iku = aller
 - kuru = venir
-- kaeru = revenir
+- kau = revenir
 - dekiru = être capable -> 2eme
 - wakaru = comprendre
 - miru = regarder/voir -> 2eme
